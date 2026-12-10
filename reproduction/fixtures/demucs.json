@@ -1,0 +1,31 @@
+{
+  "model": "htdemucs",
+  "package": "4.0.1",
+  "pytorch": "2.11.0+cu130",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 2080 Ti",
+  "model_rate": 44100,
+  "channels": 2,
+  "mono_duplicated": true,
+  "shifts": 0,
+  "chunk_overlap": 0.25,
+  "weight_file": "955717e8-8726e21a.th",
+  "weight_sha256": "8726e21a993978c7ba086d3872e7608d7d5bfca646ca4aca459ffda844faa8b4",
+  "trials": [
+    {
+      "id": "T1",
+      "seconds": 2.497602999999799,
+      "input_sha256": "3f65f10639c19cdf267fec2f3f22b94cb14e6ff1f59ee301eda7f0724c583a2a"
+    },
+    {
+      "id": "T2",
+      "seconds": 0.17000189999998838,
+      "input_sha256": "ba70987a94ffc1501365a777dca3e6d9a8acc1ce34a8f85902e64e1ffc106873"
+    },
+    {
+      "id": "T3",
+      "seconds": 0.16351980000035837,
+      "input_sha256": "bc3d7cc9dc73e7f2d06182478f15c1c559a655231a574c8605628246b37cb292"
+    }
+  ]
+}

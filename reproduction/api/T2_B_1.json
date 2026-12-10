@@ -1,0 +1,85 @@
+{
+  "track": "T2",
+  "condition": "B",
+  "repeat": 1,
+  "model_requested": "gemini-nano-banana-3",
+  "inputs": [
+    {
+      "role": "test mixture",
+      "path": "T2_mix.png",
+      "sha256": "76f2e59f4780ba3766f7b6faa6b3688f357af54c5f66f0f32120cdb3b75d1c61"
+    },
+    {
+      "role": "example isolated vocals from another song",
+      "path": "R_vocals.png",
+      "sha256": "29e67076e9c2a1381c3a98391990b91c7ac2a1b1a37e7fab38874c5b08d2fbdd"
+    }
+  ],
+  "prompt": "The supplied pictures are actual grayscale linear-frequency STFT magnitudes. Each is exactly 1024 by 1024. Time runs left to right (0 to 5.11 seconds). Frequency runs bottom to top (0 to 7984.375 Hz). Black is -78 dBFS, white is 0 dBFS. All inputs share the same physical axes and scale. Return exactly one 1024 by 1024 opaque grayscale mask image. Its pixels must coincide exactly with the first image, with no shift, crop, external margins, rotation, axes, text, symbols or color. Do not reproduce the input picture's spectral brightness in your output: white means confident membership in the target class, black means nonmembership, and intermediate gray means uncertainty. Leave empty background black.\nThe first image is the test mixture of sung human voice and backing instruments. Mark the time-frequency bins in which the singing voice is the dominant source, including its moving harmonic trajectories and consonants. Exclude drum impacts, stationary or rhythmically repeated synth lines, pitched instruments, and regions without singing. Work on the first image only.\nThe second image is a separate example of isolated voice from a different song. Use it only as a cue to the visual features of singing. Do not copy its timing or contours.",
+  "endpoint": "https://generativelanguage.googleapis.com/v1beta/interactions",
+  "api_revision": "2026-05-20",
+  "generation_config": {
+    "thinking_level": "minimal"
+  },
+  "response_format": {
+    "type": "image",
+    "mime_type": "image/png",
+    "image_size": "1K",
+    "aspect_ratio": "1:1"
+  },
+  "store": false,
+  "http_status": 200,
+  "model": "gemini-nano-banana-3",
+  "status": "completed",
+  "usage": {
+    "total_tokens": 4156,
+    "total_input_tokens": 2538,
+    "input_tokens_by_modality": [
+      {
+        "modality": "image",
+        "tokens": 2240
+      },
+      {
+        "modality": "text",
+        "tokens": 298
+      }
+    ],
+    "total_cached_tokens": 430,
+    "cached_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 50
+      },
+      {
+        "modality": "image",
+        "tokens": 380
+      }
+    ],
+    "total_output_tokens": 1120,
+    "output_tokens_by_modality": [
+      {
+        "modality": "image",
+        "tokens": 1120
+      }
+    ],
+    "total_tool_use_tokens": 0,
+    "total_thought_tokens": 498,
+    "initial_input_tokens": 2538
+  },
+  "estimated_usd": 0.0405615,
+  "images": [
+    {
+      "file": "T2_B_1_1.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "sha256": "8b2e54f920b38f33cc0e233d6d893ebd236493c02df311935159715812bfc7da",
+      "mime_type": "image/png"
+    }
+  ],
+  "text": [],
+  "seconds": 9.185
+}

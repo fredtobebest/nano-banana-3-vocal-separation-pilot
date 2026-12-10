@@ -6,7 +6,7 @@ Turning audio into a spectrogram lets an image model draw selections directly on
 
 **Raw Demucs won across all three test excerpts.** Every one of the six post-processing runs with Nano Banana 3 (NB3) lowered SI-SDR, with a median drop of **4.70 dB**. In loudness-matched blind listening, raw Demucs also won all six pairs for both more natural, intact vocals and less audible bleed. Showing NB3 reference spectrograms from another song occasionally helped it locate vocal regions, though the effect varied across tracks and came with a clear trade-off between preserving vocals and suppressing accompaniment.
 
-[Trial-level scores](data/trials.csv) · [Listening choices](data/listening.csv) · [Model prompts](data/request-plan.json) · [Source stems and excerpt boundaries](data/excerpts.json)
+[Trial-level scores](data/trials.csv) · [Listening choices](data/listening.csv) · [Model prompts](data/request-plan.json) · [Source stems and excerpt boundaries](data/excerpts.json) · [Reproduction guide and scripts](REPRODUCE.md)
 
 ## Setup and source material
 

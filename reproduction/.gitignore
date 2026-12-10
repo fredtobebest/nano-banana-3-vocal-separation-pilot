@@ -1,0 +1,9 @@
+__pycache__/
+/results/
+/api/*
+!/api/*.json
+/fixtures/*
+!/fixtures/*.json
+/sources/*
+!/sources/album_index.js
+!/sources/downloads.json

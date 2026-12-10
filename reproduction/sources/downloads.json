@@ -1,0 +1,308 @@
+[
+  {
+    "name": "1.Hydrogen_Stem_BEEPS.m4a",
+    "url": "https://hydrogen.ichbinsoftware.com/1.Hydrogen_Stem_BEEPS.m4a",
+    "bytes": 7259397,
+    "sha256": "e3760e4e90f0e42dc88561a3f6f0d8b3d57cd5c67cd606f743aefe93c53425bd"
+  },
+  {
+    "name": "1.Hydrogen_Stem_BGVOX HARMONY.m4a",
+    "url": "https://hydrogen.ichbinsoftware.com/1.Hydrogen_Stem_BGVOX%20HARMONY.m4a",
+    "bytes": 7266452,
+    "sha256": "d24636dbff9d7599c1e3334b641c55a687750a2570608a632bdb05df9c27e036"
+  },
+  {
+    "name": "1.Hydrogen_Stem_DRUMS BREAK 1.m4a",
+    "url": "https://hydrogen.ichbinsoftware.com/1.Hydrogen_Stem_DRUMS%20BREAK%201.m4a",
+    "bytes": 7261294,
+    "sha256": "c94861af2817906310c1078985b3a75fe9f1769b97b033394f73d47f2d77a6f1"
+  },
+  {
+    "name": "1.Hydrogen_Stem_MAIN DRUMS.m4a",
+    "url": "https://hydrogen.ichbinsoftware.com/1.Hydrogen_Stem_MAIN%20DRUMS.m4a",
+    "bytes": 7264840,
+    "sha256": "d06324fbf1a258dee6dc4943ccdb3527fabcd86b3a36376e45fff320dc9d72f2"
+  },
+  {
+    "name": "1.Hydrogen_Stem_MINILOGUE SYNTH.m4a",
+    "url": "https://hydrogen.ichbinsoftware.com/1.Hydrogen_Stem_MINILOGUE%20SYNTH.m4a",
+    "bytes": 7347884,
+    "sha256": "adc6fe854ec0c2d47b6a49bde92afea0bbe5da6dc9908337c7c48a5b0f7fc7a9"
+  },
+  {
+    "name": "1.Hydrogen_Stem_VOX LEAD.m4a",
+    "url": "https://hydrogen.ichbinsoftware.com/1.Hydrogen_Stem_VOX%20LEAD.m4a",
+    "bytes": 6661255,
+    "sha256": "43e745069b236d23580a8ced830ca8afe7ebf8a3c20fcd97b36f49f6411fb59a"
+  },
+  {
+    "name": "2.Lithium_Stem_ALT HH.m4a",
+    "url": "https://lithium.ichbinsoftware.com/2.Lithium_Stem_ALT%20HH.m4a",
+    "bytes": 1250748,
+    "sha256": "70c0e571de8370bae4612052dd0c971604b08f296bcdd8d3c1b471531f1880c0"
+  },
+  {
+    "name": "2.Lithium_Stem_ARP DIST.m4a",
+    "url": "https://lithium.ichbinsoftware.com/2.Lithium_Stem_ARP%20DIST.m4a",
+    "bytes": 1653848,
+    "sha256": "de2081556e9060de63dbee953f8919e6d8d22b33773aa6ab0830c66533c2f01b"
+  },
+  {
+    "name": "2.Lithium_Stem_BEEP.m4a",
+    "url": "https://lithium.ichbinsoftware.com/2.Lithium_Stem_BEEP.m4a",
+    "bytes": 580511,
+    "sha256": "d83d22d7dfc0b84276332f56b9567b790c77009d0bee6d25512d0c9b2973d983"
+  },
+  {
+    "name": "2.Lithium_Stem_BGVOX MAIN.m4a",
+    "url": "https://lithium.ichbinsoftware.com/2.Lithium_Stem_BGVOX%20MAIN.m4a",
+    "bytes": 3556338,
+    "sha256": "48bbc4cef1c17139d9895217fff0b5e31113b5cf3d37fb010f300a49fca06a26"
+  },
+  {
+    "name": "2.Lithium_Stem_BREAK BEAT.m4a",
+    "url": "https://lithium.ichbinsoftware.com/2.Lithium_Stem_BREAK%20BEAT.m4a",
+    "bytes": 1151294,
+    "sha256": "d798783b7b6d48c9a4207bb24e79b28d5f0f819b9e5a9c19449abae1e3b4bfa3"
+  },
+  {
+    "name": "2.Lithium_Stem_ECHO PAD.m4a",
+    "url": "https://lithium.ichbinsoftware.com/2.Lithium_Stem_ECHO%20PAD.m4a",
+    "bytes": 407372,
+    "sha256": "6f5d2926b29e6feef0720b61f037e825c0cc342afb227227baadba5918302afb"
+  },
+  {
+    "name": "2.Lithium_Stem_FILL PIANO.m4a",
+    "url": "https://lithium.ichbinsoftware.com/2.Lithium_Stem_FILL%20PIANO.m4a",
+    "bytes": 598905,
+    "sha256": "c79205402b53f7fb4e63b899a656d632687c32f09dc55fd5d13e4272d30a7e06"
+  },
+  {
+    "name": "2.Lithium_Stem_HAT FILL.m4a",
+    "url": "https://lithium.ichbinsoftware.com/2.Lithium_Stem_HAT%20FILL.m4a",
+    "bytes": 696238,
+    "sha256": "fee09461dd289c4ca35f96823fe46b6730c7e723ba9103814a3610cadfd7c3a2"
+  },
+  {
+    "name": "2.Lithium_Stem_HATS.m4a",
+    "url": "https://lithium.ichbinsoftware.com/2.Lithium_Stem_HATS.m4a",
+    "bytes": 1386486,
+    "sha256": "85dadf16bd7f8d8623ab5a55ad9ecc5e0e1ff65794d7fc33fd081fbdb362d344"
+  },
+  {
+    "name": "2.Lithium_Stem_HOUSE BEAT.m4a",
+    "url": "https://lithium.ichbinsoftware.com/2.Lithium_Stem_HOUSE%20BEAT.m4a",
+    "bytes": 1085275,
+    "sha256": "fd3856b636f961b02a99617c9b8def0c7611d852affd4c889d6dd8a18d2fa576"
+  },
+  {
+    "name": "2.Lithium_Stem_INTRO DRUMS.m4a",
+    "url": "https://lithium.ichbinsoftware.com/2.Lithium_Stem_INTRO%20DRUMS.m4a",
+    "bytes": 1061319,
+    "sha256": "f24148f5b364759cce6e6fb665583510769fdd890812b4f7693d3a74f17aa812"
+  },
+  {
+    "name": "2.Lithium_Stem_KICK.m4a",
+    "url": "https://lithium.ichbinsoftware.com/2.Lithium_Stem_KICK.m4a",
+    "bytes": 946326,
+    "sha256": "1949be2a161781c04a37ca3c04fde473b8ae0b42950047315bc5e79c72125713"
+  },
+  {
+    "name": "2.Lithium_Stem_MELODY PAD.m4a",
+    "url": "https://lithium.ichbinsoftware.com/2.Lithium_Stem_MELODY%20PAD.m4a",
+    "bytes": 1070933,
+    "sha256": "21c5e7fc09a9f72bc7fe83149c0b7989fe3e4688815f7c25f53448b573e0b22b"
+  },
+  {
+    "name": "2.Lithium_Stem_MINILOGUE_SYNTH.m4a",
+    "url": "https://lithium.ichbinsoftware.com/2.Lithium_Stem_MINILOGUE_SYNTH.m4a",
+    "bytes": 4771309,
+    "sha256": "cce3f43ad6aeb752ff8520915882ea0825a8f05d264719ac346cfc6b6f6d0237"
+  },
+  {
+    "name": "2.Lithium_Stem_PLUCK.m4a",
+    "url": "https://lithium.ichbinsoftware.com/2.Lithium_Stem_PLUCK.m4a",
+    "bytes": 1255697,
+    "sha256": "55541ad395f5b471a22f03103a7a95aa1ebc8675b0904e4a48894d91b76e31af"
+  },
+  {
+    "name": "2.Lithium_Stem_SY BASS.m4a",
+    "url": "https://lithium.ichbinsoftware.com/2.Lithium_Stem_SY%20BASS.m4a",
+    "bytes": 2158738,
+    "sha256": "346a496ded49dd4c36a1de5d32933f4a5c8c26087a1ba5702f706c6419ba8835"
+  },
+  {
+    "name": "2.Lithium_Stem_TOMS.m4a",
+    "url": "https://lithium.ichbinsoftware.com/2.Lithium_Stem_TOMS.m4a",
+    "bytes": 558408,
+    "sha256": "43145c03d0b3c3eceaed057967de9034b8d8d5bc9a88c62050be35d4bc88453d"
+  },
+  {
+    "name": "2.Lithium_Stem_VOX LEAD.m4a",
+    "url": "https://lithium.ichbinsoftware.com/2.Lithium_Stem_VOX%20LEAD.m4a",
+    "bytes": 1891628,
+    "sha256": "fc7595d9541c2d706775a17cd3351546fd294bd8119206aee1def13e218145fc"
+  },
+  {
+    "name": "3.Sodium_Stem_ALT HATS.m4a",
+    "url": "https://sodium.ichbinsoftware.com/3.Sodium_Stem_ALT%20HATS.m4a",
+    "bytes": 295097,
+    "sha256": "c7caec86d5dd38d706def0e2084fd00c50002fb059e4e1cfc8237f5f281c260f"
+  },
+  {
+    "name": "3.Sodium_Stem_BASS STAB.m4a",
+    "url": "https://sodium.ichbinsoftware.com/3.Sodium_Stem_BASS%20STAB.m4a",
+    "bytes": 3785416,
+    "sha256": "2f2b1d97b01cf3c6559ad23e28c4c9c6c581505e3ba3cc82e6d40a5ae62bb831"
+  },
+  {
+    "name": "3.Sodium_Stem_BGVOX OOH.m4a",
+    "url": "https://sodium.ichbinsoftware.com/3.Sodium_Stem_BGVOX%20OOH.m4a",
+    "bytes": 2235430,
+    "sha256": "183e15fa4e0f565dce6a8a66f5519bd0865c6e3626ab33f429c8015d3933ca81"
+  },
+  {
+    "name": "3.Sodium_Stem_CLAP.m4a",
+    "url": "https://sodium.ichbinsoftware.com/3.Sodium_Stem_CLAP.m4a",
+    "bytes": 976087,
+    "sha256": "0f437d4b1ac905ae8bda0d48f298b78c0fc95bcef40c9cfa59f84cb344301452"
+  },
+  {
+    "name": "3.Sodium_Stem_FAST HATS.m4a",
+    "url": "https://sodium.ichbinsoftware.com/3.Sodium_Stem_FAST%20HATS.m4a",
+    "bytes": 2208639,
+    "sha256": "65a85671bc3e05e812b5f4252b363c6c2dda1466d4f67c30e5a6c454346d1d6f"
+  },
+  {
+    "name": "3.Sodium_Stem_FILL BUILD.m4a",
+    "url": "https://sodium.ichbinsoftware.com/3.Sodium_Stem_FILL%20BUILD.m4a",
+    "bytes": 1996741,
+    "sha256": "c973b13c365fbf6549d0935704c190c76582ed1a4a764d5e84e85e5bc5855ad1"
+  },
+  {
+    "name": "3.Sodium_Stem_GLITCH HH.m4a",
+    "url": "https://sodium.ichbinsoftware.com/3.Sodium_Stem_GLITCH%20HH.m4a",
+    "bytes": 1763027,
+    "sha256": "b06c04048f27159ce5051da9fd433d4c6ba850584853d520ad6730eaad4a2def"
+  },
+  {
+    "name": "3.Sodium_Stem_HH.m4a",
+    "url": "https://sodium.ichbinsoftware.com/3.Sodium_Stem_HH.m4a",
+    "bytes": 896205,
+    "sha256": "01c076275311b535964f2a7b390ef99818dc4da93f75eec08ade088d41aabdfd"
+  },
+  {
+    "name": "3.Sodium_Stem_HIGH STABS.m4a",
+    "url": "https://sodium.ichbinsoftware.com/3.Sodium_Stem_HIGH%20STABS.m4a",
+    "bytes": 2903512,
+    "sha256": "3eb1e8e296f87e76a815e56ff2f4cb0fa0a98e192a335dce1461d0526db62033"
+  },
+  {
+    "name": "3.Sodium_Stem_K & SN.m4a",
+    "url": "https://sodium.ichbinsoftware.com/3.Sodium_Stem_K%20%26%20SN.m4a",
+    "bytes": 865526,
+    "sha256": "7b982f8959d30d7981b9e92764dcddc32ba23eefae093c07c6a9334d2341f78b"
+  },
+  {
+    "name": "3.Sodium_Stem_KICK.m4a",
+    "url": "https://sodium.ichbinsoftware.com/3.Sodium_Stem_KICK.m4a",
+    "bytes": 2117434,
+    "sha256": "f8bf385d735993cb2f850634f177f5b5172e3968fc0f3da5f0fa8f200374769b"
+  },
+  {
+    "name": "3.Sodium_Stem_MINILOGUE_SYNTH.m4a",
+    "url": "https://sodium.ichbinsoftware.com/3.Sodium_Stem_MINILOGUE_SYNTH.m4a",
+    "bytes": 4224522,
+    "sha256": "29f4d9e1f2e7e0e41f131f47dac2670a24ae2021fced60df959b111abc08cd89"
+  },
+  {
+    "name": "3.Sodium_Stem_PLUCK.m4a",
+    "url": "https://sodium.ichbinsoftware.com/3.Sodium_Stem_PLUCK.m4a",
+    "bytes": 5719606,
+    "sha256": "10ab3cd2935072fc9d08fc4877eb1cbc6ed7fc46805935dbce05de1fdc13b221"
+  },
+  {
+    "name": "3.Sodium_Stem_SLIDE.m4a",
+    "url": "https://sodium.ichbinsoftware.com/3.Sodium_Stem_SLIDE.m4a",
+    "bytes": 385559,
+    "sha256": "7ab144df4212c532eaac8a149aaab8f73d168d4213c75ab7864a672198d2c182"
+  },
+  {
+    "name": "3.Sodium_Stem_SLOW BEAT.m4a",
+    "url": "https://sodium.ichbinsoftware.com/3.Sodium_Stem_SLOW%20BEAT.m4a",
+    "bytes": 2606061,
+    "sha256": "862d924a98c185036fcff21f556dd84fc0ef765b4f2e51379f200849aa140dd1"
+  },
+  {
+    "name": "3.Sodium_Stem_SWEEPS.m4a",
+    "url": "https://sodium.ichbinsoftware.com/3.Sodium_Stem_SWEEPS.m4a",
+    "bytes": 1025436,
+    "sha256": "c1b859530785c62b28098e4b5d616bec492a8d2feba61bc8a4deac829978cdc2"
+  },
+  {
+    "name": "3.Sodium_Stem_SY BASS.m4a",
+    "url": "https://sodium.ichbinsoftware.com/3.Sodium_Stem_SY%20BASS.m4a",
+    "bytes": 881922,
+    "sha256": "d3e7f5bcffcc7103ea36f6d5a72992c1808dbcef9fd0f5851aa85c5b2f5a4558"
+  },
+  {
+    "name": "3.Sodium_Stem_TOPS.m4a",
+    "url": "https://sodium.ichbinsoftware.com/3.Sodium_Stem_TOPS.m4a",
+    "bytes": 1706854,
+    "sha256": "3ec16e89689f764202d42dbd5f85b302466e18899b9b72b146a51f2a79067245"
+  },
+  {
+    "name": "3.Sodium_Stem_TRANSISTION.m4a",
+    "url": "https://sodium.ichbinsoftware.com/3.Sodium_Stem_TRANSISTION.m4a",
+    "bytes": 307533,
+    "sha256": "8e0448cbfa940c07bd408c4f97c0ebfa53d43ac1fcbc381780d6e84720fcf903"
+  },
+  {
+    "name": "3.Sodium_Stem_VOX LEAD.m4a",
+    "url": "https://sodium.ichbinsoftware.com/3.Sodium_Stem_VOX%20LEAD.m4a",
+    "bytes": 2385157,
+    "sha256": "85116732ae30e6f57197ae1488776463ba9689c9eb2f82935290edf94e1e0b19"
+  },
+  {
+    "name": "5.Rubidium_Stem_BGVOX.m4a",
+    "url": "https://rubidium.ichbinsoftware.com/5.Rubidium_Stem_BGVOX.m4a",
+    "bytes": 3273985,
+    "sha256": "8f28866ef6c352f68a6e9681d1ae855b0b8456650a9a4fc7219de6d6ac86e3e4"
+  },
+  {
+    "name": "5.Rubidium_Stem_DRUMS 2.m4a",
+    "url": "https://rubidium.ichbinsoftware.com/5.Rubidium_Stem_DRUMS%202.m4a",
+    "bytes": 4926907,
+    "sha256": "0cea813c2e7fa7efb114db56363a5505d788dee86b7c8ed81ad5edcfca438ea3"
+  },
+  {
+    "name": "5.Rubidium_Stem_DRUMS MAIN.m4a",
+    "url": "https://rubidium.ichbinsoftware.com/5.Rubidium_Stem_DRUMS%20MAIN.m4a",
+    "bytes": 5692883,
+    "sha256": "1a7b9919d436fa76a5d7327efb681cb3aaa864e8d198ef39a08d6036c362747e"
+  },
+  {
+    "name": "5.Rubidium_Stem_MELODY BREAK.m4a",
+    "url": "https://rubidium.ichbinsoftware.com/5.Rubidium_Stem_MELODY%20BREAK.m4a",
+    "bytes": 3186348,
+    "sha256": "f20837cf55fbfa4efbac5ff10181113f43f68e4329babb7d7c75db64555fc029"
+  },
+  {
+    "name": "5.Rubidium_Stem_MINILOGUE_SYNTH.m4a",
+    "url": "https://rubidium.ichbinsoftware.com/5.Rubidium_Stem_MINILOGUE_SYNTH.m4a",
+    "bytes": 6320690,
+    "sha256": "040beb9556ec5b61f4392b6ced0f85da84e4d63b509b540a56dd2846360cb96a"
+  },
+  {
+    "name": "5.Rubidium_Stem_PLUCK.m4a",
+    "url": "https://rubidium.ichbinsoftware.com/5.Rubidium_Stem_PLUCK.m4a",
+    "bytes": 2898337,
+    "sha256": "236028ee83001dd56811d5093105f1db85b63e98c515e1a7780c9f5774e1c5c5"
+  },
+  {
+    "name": "5.Rubidium_Stem_VOX LEAD.m4a",
+    "url": "https://rubidium.ichbinsoftware.com/5.Rubidium_Stem_VOX%20LEAD.m4a",
+    "bytes": 5596194,
+    "sha256": "fe08bd5eb0588d34cb51a13581fb6e0772ea07f2692e0bc78728b169a9327129"
+  }
+]

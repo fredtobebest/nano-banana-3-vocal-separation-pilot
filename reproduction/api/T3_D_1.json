@@ -1,0 +1,70 @@
+{
+  "track": "T3",
+  "condition": "D",
+  "repeat": 1,
+  "model_requested": "gemini-nano-banana-3",
+  "inputs": [
+    {
+      "role": "test Demucs estimated voice",
+      "path": "T3_demucs.png",
+      "sha256": "20d2ba73641506dd48c5bb7f9d78f42d30a12e0a6f7c5aeb2652c99812ea4d7d"
+    }
+  ],
+  "prompt": "The supplied pictures are actual grayscale linear-frequency STFT magnitudes. Each is exactly 1024 by 1024. Time runs left to right (0 to 5.11 seconds). Frequency runs bottom to top (0 to 7984.375 Hz). Black is -78 dBFS, white is 0 dBFS. All inputs share the same physical axes and scale. Return exactly one 1024 by 1024 opaque grayscale mask image. Its pixels must coincide exactly with the first image, with no shift, crop, external margins, rotation, axes, text, symbols or color. Do not reproduce the input picture's spectral brightness in your output: white means confident membership in the target class, black means nonmembership, and intermediate gray means uncertainty. Leave empty background black.\nThe first image is a local separator's estimated singing-voice stem. Mark ONLY bins that most likely contain residual instrumental accompaniment, such as isolated drum or synth patterns, with little protected voice energy. Mark those white. Keep black any sung voice, its changing harmonic and onset structure, audible breaths, and every region where removing energy may damage singing. If you see no confident residual accompaniment, return an all-black mask.",
+  "endpoint": "https://generativelanguage.googleapis.com/v1beta/interactions",
+  "api_revision": "2026-05-20",
+  "generation_config": {
+    "thinking_level": "minimal"
+  },
+  "response_format": {
+    "type": "image",
+    "mime_type": "image/png",
+    "image_size": "1K",
+    "aspect_ratio": "1:1"
+  },
+  "store": false,
+  "http_status": 200,
+  "model": "gemini-nano-banana-3",
+  "status": "completed",
+  "usage": {
+    "total_tokens": 3149,
+    "total_input_tokens": 1391,
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 271
+      },
+      {
+        "modality": "image",
+        "tokens": 1120
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_output_tokens": 1120,
+    "output_tokens_by_modality": [
+      {
+        "modality": "image",
+        "tokens": 1120
+      }
+    ],
+    "total_tool_use_tokens": 0,
+    "total_thought_tokens": 638,
+    "initial_input_tokens": 1391
+  },
+  "estimated_usd": 0.0404715,
+  "images": [
+    {
+      "file": "T3_D_1_1.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "sha256": "e6198027e4cbba6af67bb76a5c98c85e12f709bdf0d151906dc2e5d1dcb59085",
+      "mime_type": "image/png"
+    }
+  ],
+  "text": [],
+  "seconds": 9.068
+}
