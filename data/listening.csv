@@ -1,0 +1,13 @@
+pair,excerpt,x_condition,x_run,y_condition,y_run,vocals_preference,lower_residual_accompaniment_preference
+P01,T1,baseline,0,D,1,baseline,baseline
+P02,T1,D,2,baseline,0,baseline,baseline
+P03,T2,D,1,baseline,0,baseline,baseline
+P04,T2,D,2,baseline,0,baseline,baseline
+P05,T3,baseline,0,D,1,baseline,baseline
+P06,T3,D,2,baseline,0,baseline,baseline
+Q01,T1,B,1,A,1,tie,tie
+Q02,T1,B,1,C,1,tie,tie
+Q03,T2,A,1,B,1,A,tie
+Q04,T2,C,1,B,1,C,B
+Q05,T3,A,1,B,1,A,B
+Q06,T3,B,1,C,1,C,tie

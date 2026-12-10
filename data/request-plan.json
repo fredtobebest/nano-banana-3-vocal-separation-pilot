@@ -1,0 +1,716 @@
+[
+  {
+    "track": "T2",
+    "condition": "D",
+    "repeat": 1,
+    "model_requested": "gemini-nano-banana-3",
+    "inputs": [
+      {
+        "role": "test Demucs estimated voice",
+        "path": "T2_demucs.png",
+        "sha256": "2ff153a9ab355be76cb96b889705fa6a72a37def2c80eda9bb35686fdbd8f1ac"
+      }
+    ],
+    "prompt": "The supplied pictures are actual grayscale linear-frequency STFT magnitudes. Each is exactly 1024 by 1024. Time runs left to right (0 to 5.11 seconds). Frequency runs bottom to top (0 to 7984.375 Hz). Black is -78 dBFS, white is 0 dBFS. All inputs share the same physical axes and scale. Return exactly one 1024 by 1024 opaque grayscale mask image. Its pixels must coincide exactly with the first image, with no shift, crop, external margins, rotation, axes, text, symbols or color. Do not reproduce the input picture's spectral brightness in your output: white means confident membership in the target class, black means nonmembership, and intermediate gray means uncertainty. Leave empty background black.\nThe first image is a local separator's estimated singing-voice stem. Mark ONLY bins that most likely contain residual instrumental accompaniment, such as isolated drum or synth patterns, with little protected voice energy. Mark those white. Keep black any sung voice, its changing harmonic and onset structure, audible breaths, and every region where removing energy may damage singing. If you see no confident residual accompaniment, return an all-black mask.",
+    "endpoint": "https://generativelanguage.googleapis.com/v1beta/interactions",
+    "api_revision": "2026-05-20",
+    "generation_config": {
+      "thinking_level": "minimal"
+    },
+    "response_format": {
+      "type": "image",
+      "mime_type": "image/png",
+      "image_size": "1K",
+      "aspect_ratio": "1:1"
+    },
+    "store": false
+  },
+  {
+    "track": "T2",
+    "condition": "A",
+    "repeat": 1,
+    "model_requested": "gemini-nano-banana-3",
+    "inputs": [
+      {
+        "role": "test mixture",
+        "path": "T2_mix.png",
+        "sha256": "76f2e59f4780ba3766f7b6faa6b3688f357af54c5f66f0f32120cdb3b75d1c61"
+      }
+    ],
+    "prompt": "The supplied pictures are actual grayscale linear-frequency STFT magnitudes. Each is exactly 1024 by 1024. Time runs left to right (0 to 5.11 seconds). Frequency runs bottom to top (0 to 7984.375 Hz). Black is -78 dBFS, white is 0 dBFS. All inputs share the same physical axes and scale. Return exactly one 1024 by 1024 opaque grayscale mask image. Its pixels must coincide exactly with the first image, with no shift, crop, external margins, rotation, axes, text, symbols or color. Do not reproduce the input picture's spectral brightness in your output: white means confident membership in the target class, black means nonmembership, and intermediate gray means uncertainty. Leave empty background black.\nThe first image is the test mixture of sung human voice and backing instruments. Mark the time-frequency bins in which the singing voice is the dominant source, including its moving harmonic trajectories and consonants. Exclude drum impacts, stationary or rhythmically repeated synth lines, pitched instruments, and regions without singing. Work on the first image only.",
+    "endpoint": "https://generativelanguage.googleapis.com/v1beta/interactions",
+    "api_revision": "2026-05-20",
+    "generation_config": {
+      "thinking_level": "minimal"
+    },
+    "response_format": {
+      "type": "image",
+      "mime_type": "image/png",
+      "image_size": "1K",
+      "aspect_ratio": "1:1"
+    },
+    "store": false
+  },
+  {
+    "track": "T1",
+    "condition": "C",
+    "repeat": 1,
+    "model_requested": "gemini-nano-banana-3",
+    "inputs": [
+      {
+        "role": "test mixture",
+        "path": "T1_mix.png",
+        "sha256": "07338985058b54adb918869999d8bb0b9f9ef3c06c7e72d164fb220800c142e7"
+      },
+      {
+        "role": "example mixture from another song",
+        "path": "R_mix.png",
+        "sha256": "7db0e391a0686bf08decea83158f93c2dd62113e59e8ddd55993a76234fca375"
+      },
+      {
+        "role": "example isolated vocals from another song",
+        "path": "R_vocals.png",
+        "sha256": "29e67076e9c2a1381c3a98391990b91c7ac2a1b1a37e7fab38874c5b08d2fbdd"
+      }
+    ],
+    "prompt": "The supplied pictures are actual grayscale linear-frequency STFT magnitudes. Each is exactly 1024 by 1024. Time runs left to right (0 to 5.11 seconds). Frequency runs bottom to top (0 to 7984.375 Hz). Black is -78 dBFS, white is 0 dBFS. All inputs share the same physical axes and scale. Return exactly one 1024 by 1024 opaque grayscale mask image. Its pixels must coincide exactly with the first image, with no shift, crop, external margins, rotation, axes, text, symbols or color. Do not reproduce the input picture's spectral brightness in your output: white means confident membership in the target class, black means nonmembership, and intermediate gray means uncertainty. Leave empty background black.\nThe first image is the test mixture of sung human voice and backing instruments. Mark the time-frequency bins in which the singing voice is the dominant source, including its moving harmonic trajectories and consonants. Exclude drum impacts, stationary or rhythmically repeated synth lines, pitched instruments, and regions without singing. Work on the first image only.\nThe second and third images are a labelled example from a different song: mixture first, then the corresponding isolated voice. Use the pair to understand which structures carry voice. Do not copy the example's timing or contours.",
+    "endpoint": "https://generativelanguage.googleapis.com/v1beta/interactions",
+    "api_revision": "2026-05-20",
+    "generation_config": {
+      "thinking_level": "minimal"
+    },
+    "response_format": {
+      "type": "image",
+      "mime_type": "image/png",
+      "image_size": "1K",
+      "aspect_ratio": "1:1"
+    },
+    "store": false
+  },
+  {
+    "track": "T3",
+    "condition": "A",
+    "repeat": 2,
+    "model_requested": "gemini-nano-banana-3",
+    "inputs": [
+      {
+        "role": "test mixture",
+        "path": "T3_mix.png",
+        "sha256": "49af1d5c6d4301fe5c0c21094a330a37e8175375ea2aa3d239e15772dbbbe827"
+      }
+    ],
+    "prompt": "The supplied pictures are actual grayscale linear-frequency STFT magnitudes. Each is exactly 1024 by 1024. Time runs left to right (0 to 5.11 seconds). Frequency runs bottom to top (0 to 7984.375 Hz). Black is -78 dBFS, white is 0 dBFS. All inputs share the same physical axes and scale. Return exactly one 1024 by 1024 opaque grayscale mask image. Its pixels must coincide exactly with the first image, with no shift, crop, external margins, rotation, axes, text, symbols or color. Do not reproduce the input picture's spectral brightness in your output: white means confident membership in the target class, black means nonmembership, and intermediate gray means uncertainty. Leave empty background black.\nThe first image is the test mixture of sung human voice and backing instruments. Mark the time-frequency bins in which the singing voice is the dominant source, including its moving harmonic trajectories and consonants. Exclude drum impacts, stationary or rhythmically repeated synth lines, pitched instruments, and regions without singing. Work on the first image only.",
+    "endpoint": "https://generativelanguage.googleapis.com/v1beta/interactions",
+    "api_revision": "2026-05-20",
+    "generation_config": {
+      "thinking_level": "minimal"
+    },
+    "response_format": {
+      "type": "image",
+      "mime_type": "image/png",
+      "image_size": "1K",
+      "aspect_ratio": "1:1"
+    },
+    "store": false
+  },
+  {
+    "track": "T1",
+    "condition": "D",
+    "repeat": 2,
+    "model_requested": "gemini-nano-banana-3",
+    "inputs": [
+      {
+        "role": "test Demucs estimated voice",
+        "path": "T1_demucs.png",
+        "sha256": "5c2b023dbaffa77cfbb18d5aff0e0a5733a2577a6cfd7974b7f9a044ef134f0e"
+      }
+    ],
+    "prompt": "The supplied pictures are actual grayscale linear-frequency STFT magnitudes. Each is exactly 1024 by 1024. Time runs left to right (0 to 5.11 seconds). Frequency runs bottom to top (0 to 7984.375 Hz). Black is -78 dBFS, white is 0 dBFS. All inputs share the same physical axes and scale. Return exactly one 1024 by 1024 opaque grayscale mask image. Its pixels must coincide exactly with the first image, with no shift, crop, external margins, rotation, axes, text, symbols or color. Do not reproduce the input picture's spectral brightness in your output: white means confident membership in the target class, black means nonmembership, and intermediate gray means uncertainty. Leave empty background black.\nThe first image is a local separator's estimated singing-voice stem. Mark ONLY bins that most likely contain residual instrumental accompaniment, such as isolated drum or synth patterns, with little protected voice energy. Mark those white. Keep black any sung voice, its changing harmonic and onset structure, audible breaths, and every region where removing energy may damage singing. If you see no confident residual accompaniment, return an all-black mask.",
+    "endpoint": "https://generativelanguage.googleapis.com/v1beta/interactions",
+    "api_revision": "2026-05-20",
+    "generation_config": {
+      "thinking_level": "minimal"
+    },
+    "response_format": {
+      "type": "image",
+      "mime_type": "image/png",
+      "image_size": "1K",
+      "aspect_ratio": "1:1"
+    },
+    "store": false
+  },
+  {
+    "track": "T1",
+    "condition": "B",
+    "repeat": 2,
+    "model_requested": "gemini-nano-banana-3",
+    "inputs": [
+      {
+        "role": "test mixture",
+        "path": "T1_mix.png",
+        "sha256": "07338985058b54adb918869999d8bb0b9f9ef3c06c7e72d164fb220800c142e7"
+      },
+      {
+        "role": "example isolated vocals from another song",
+        "path": "R_vocals.png",
+        "sha256": "29e67076e9c2a1381c3a98391990b91c7ac2a1b1a37e7fab38874c5b08d2fbdd"
+      }
+    ],
+    "prompt": "The supplied pictures are actual grayscale linear-frequency STFT magnitudes. Each is exactly 1024 by 1024. Time runs left to right (0 to 5.11 seconds). Frequency runs bottom to top (0 to 7984.375 Hz). Black is -78 dBFS, white is 0 dBFS. All inputs share the same physical axes and scale. Return exactly one 1024 by 1024 opaque grayscale mask image. Its pixels must coincide exactly with the first image, with no shift, crop, external margins, rotation, axes, text, symbols or color. Do not reproduce the input picture's spectral brightness in your output: white means confident membership in the target class, black means nonmembership, and intermediate gray means uncertainty. Leave empty background black.\nThe first image is the test mixture of sung human voice and backing instruments. Mark the time-frequency bins in which the singing voice is the dominant source, including its moving harmonic trajectories and consonants. Exclude drum impacts, stationary or rhythmically repeated synth lines, pitched instruments, and regions without singing. Work on the first image only.\nThe second image is a separate example of isolated voice from a different song. Use it only as a cue to the visual features of singing. Do not copy its timing or contours.",
+    "endpoint": "https://generativelanguage.googleapis.com/v1beta/interactions",
+    "api_revision": "2026-05-20",
+    "generation_config": {
+      "thinking_level": "minimal"
+    },
+    "response_format": {
+      "type": "image",
+      "mime_type": "image/png",
+      "image_size": "1K",
+      "aspect_ratio": "1:1"
+    },
+    "store": false
+  },
+  {
+    "track": "T3",
+    "condition": "D",
+    "repeat": 2,
+    "model_requested": "gemini-nano-banana-3",
+    "inputs": [
+      {
+        "role": "test Demucs estimated voice",
+        "path": "T3_demucs.png",
+        "sha256": "20d2ba73641506dd48c5bb7f9d78f42d30a12e0a6f7c5aeb2652c99812ea4d7d"
+      }
+    ],
+    "prompt": "The supplied pictures are actual grayscale linear-frequency STFT magnitudes. Each is exactly 1024 by 1024. Time runs left to right (0 to 5.11 seconds). Frequency runs bottom to top (0 to 7984.375 Hz). Black is -78 dBFS, white is 0 dBFS. All inputs share the same physical axes and scale. Return exactly one 1024 by 1024 opaque grayscale mask image. Its pixels must coincide exactly with the first image, with no shift, crop, external margins, rotation, axes, text, symbols or color. Do not reproduce the input picture's spectral brightness in your output: white means confident membership in the target class, black means nonmembership, and intermediate gray means uncertainty. Leave empty background black.\nThe first image is a local separator's estimated singing-voice stem. Mark ONLY bins that most likely contain residual instrumental accompaniment, such as isolated drum or synth patterns, with little protected voice energy. Mark those white. Keep black any sung voice, its changing harmonic and onset structure, audible breaths, and every region where removing energy may damage singing. If you see no confident residual accompaniment, return an all-black mask.",
+    "endpoint": "https://generativelanguage.googleapis.com/v1beta/interactions",
+    "api_revision": "2026-05-20",
+    "generation_config": {
+      "thinking_level": "minimal"
+    },
+    "response_format": {
+      "type": "image",
+      "mime_type": "image/png",
+      "image_size": "1K",
+      "aspect_ratio": "1:1"
+    },
+    "store": false
+  },
+  {
+    "track": "T3",
+    "condition": "C",
+    "repeat": 1,
+    "model_requested": "gemini-nano-banana-3",
+    "inputs": [
+      {
+        "role": "test mixture",
+        "path": "T3_mix.png",
+        "sha256": "49af1d5c6d4301fe5c0c21094a330a37e8175375ea2aa3d239e15772dbbbe827"
+      },
+      {
+        "role": "example mixture from another song",
+        "path": "R_mix.png",
+        "sha256": "7db0e391a0686bf08decea83158f93c2dd62113e59e8ddd55993a76234fca375"
+      },
+      {
+        "role": "example isolated vocals from another song",
+        "path": "R_vocals.png",
+        "sha256": "29e67076e9c2a1381c3a98391990b91c7ac2a1b1a37e7fab38874c5b08d2fbdd"
+      }
+    ],
+    "prompt": "The supplied pictures are actual grayscale linear-frequency STFT magnitudes. Each is exactly 1024 by 1024. Time runs left to right (0 to 5.11 seconds). Frequency runs bottom to top (0 to 7984.375 Hz). Black is -78 dBFS, white is 0 dBFS. All inputs share the same physical axes and scale. Return exactly one 1024 by 1024 opaque grayscale mask image. Its pixels must coincide exactly with the first image, with no shift, crop, external margins, rotation, axes, text, symbols or color. Do not reproduce the input picture's spectral brightness in your output: white means confident membership in the target class, black means nonmembership, and intermediate gray means uncertainty. Leave empty background black.\nThe first image is the test mixture of sung human voice and backing instruments. Mark the time-frequency bins in which the singing voice is the dominant source, including its moving harmonic trajectories and consonants. Exclude drum impacts, stationary or rhythmically repeated synth lines, pitched instruments, and regions without singing. Work on the first image only.\nThe second and third images are a labelled example from a different song: mixture first, then the corresponding isolated voice. Use the pair to understand which structures carry voice. Do not copy the example's timing or contours.",
+    "endpoint": "https://generativelanguage.googleapis.com/v1beta/interactions",
+    "api_revision": "2026-05-20",
+    "generation_config": {
+      "thinking_level": "minimal"
+    },
+    "response_format": {
+      "type": "image",
+      "mime_type": "image/png",
+      "image_size": "1K",
+      "aspect_ratio": "1:1"
+    },
+    "store": false
+  },
+  {
+    "track": "T1",
+    "condition": "D",
+    "repeat": 1,
+    "model_requested": "gemini-nano-banana-3",
+    "inputs": [
+      {
+        "role": "test Demucs estimated voice",
+        "path": "T1_demucs.png",
+        "sha256": "5c2b023dbaffa77cfbb18d5aff0e0a5733a2577a6cfd7974b7f9a044ef134f0e"
+      }
+    ],
+    "prompt": "The supplied pictures are actual grayscale linear-frequency STFT magnitudes. Each is exactly 1024 by 1024. Time runs left to right (0 to 5.11 seconds). Frequency runs bottom to top (0 to 7984.375 Hz). Black is -78 dBFS, white is 0 dBFS. All inputs share the same physical axes and scale. Return exactly one 1024 by 1024 opaque grayscale mask image. Its pixels must coincide exactly with the first image, with no shift, crop, external margins, rotation, axes, text, symbols or color. Do not reproduce the input picture's spectral brightness in your output: white means confident membership in the target class, black means nonmembership, and intermediate gray means uncertainty. Leave empty background black.\nThe first image is a local separator's estimated singing-voice stem. Mark ONLY bins that most likely contain residual instrumental accompaniment, such as isolated drum or synth patterns, with little protected voice energy. Mark those white. Keep black any sung voice, its changing harmonic and onset structure, audible breaths, and every region where removing energy may damage singing. If you see no confident residual accompaniment, return an all-black mask.",
+    "endpoint": "https://generativelanguage.googleapis.com/v1beta/interactions",
+    "api_revision": "2026-05-20",
+    "generation_config": {
+      "thinking_level": "minimal"
+    },
+    "response_format": {
+      "type": "image",
+      "mime_type": "image/png",
+      "image_size": "1K",
+      "aspect_ratio": "1:1"
+    },
+    "store": false
+  },
+  {
+    "track": "T2",
+    "condition": "B",
+    "repeat": 1,
+    "model_requested": "gemini-nano-banana-3",
+    "inputs": [
+      {
+        "role": "test mixture",
+        "path": "T2_mix.png",
+        "sha256": "76f2e59f4780ba3766f7b6faa6b3688f357af54c5f66f0f32120cdb3b75d1c61"
+      },
+      {
+        "role": "example isolated vocals from another song",
+        "path": "R_vocals.png",
+        "sha256": "29e67076e9c2a1381c3a98391990b91c7ac2a1b1a37e7fab38874c5b08d2fbdd"
+      }
+    ],
+    "prompt": "The supplied pictures are actual grayscale linear-frequency STFT magnitudes. Each is exactly 1024 by 1024. Time runs left to right (0 to 5.11 seconds). Frequency runs bottom to top (0 to 7984.375 Hz). Black is -78 dBFS, white is 0 dBFS. All inputs share the same physical axes and scale. Return exactly one 1024 by 1024 opaque grayscale mask image. Its pixels must coincide exactly with the first image, with no shift, crop, external margins, rotation, axes, text, symbols or color. Do not reproduce the input picture's spectral brightness in your output: white means confident membership in the target class, black means nonmembership, and intermediate gray means uncertainty. Leave empty background black.\nThe first image is the test mixture of sung human voice and backing instruments. Mark the time-frequency bins in which the singing voice is the dominant source, including its moving harmonic trajectories and consonants. Exclude drum impacts, stationary or rhythmically repeated synth lines, pitched instruments, and regions without singing. Work on the first image only.\nThe second image is a separate example of isolated voice from a different song. Use it only as a cue to the visual features of singing. Do not copy its timing or contours.",
+    "endpoint": "https://generativelanguage.googleapis.com/v1beta/interactions",
+    "api_revision": "2026-05-20",
+    "generation_config": {
+      "thinking_level": "minimal"
+    },
+    "response_format": {
+      "type": "image",
+      "mime_type": "image/png",
+      "image_size": "1K",
+      "aspect_ratio": "1:1"
+    },
+    "store": false
+  },
+  {
+    "track": "T2",
+    "condition": "A",
+    "repeat": 2,
+    "model_requested": "gemini-nano-banana-3",
+    "inputs": [
+      {
+        "role": "test mixture",
+        "path": "T2_mix.png",
+        "sha256": "76f2e59f4780ba3766f7b6faa6b3688f357af54c5f66f0f32120cdb3b75d1c61"
+      }
+    ],
+    "prompt": "The supplied pictures are actual grayscale linear-frequency STFT magnitudes. Each is exactly 1024 by 1024. Time runs left to right (0 to 5.11 seconds). Frequency runs bottom to top (0 to 7984.375 Hz). Black is -78 dBFS, white is 0 dBFS. All inputs share the same physical axes and scale. Return exactly one 1024 by 1024 opaque grayscale mask image. Its pixels must coincide exactly with the first image, with no shift, crop, external margins, rotation, axes, text, symbols or color. Do not reproduce the input picture's spectral brightness in your output: white means confident membership in the target class, black means nonmembership, and intermediate gray means uncertainty. Leave empty background black.\nThe first image is the test mixture of sung human voice and backing instruments. Mark the time-frequency bins in which the singing voice is the dominant source, including its moving harmonic trajectories and consonants. Exclude drum impacts, stationary or rhythmically repeated synth lines, pitched instruments, and regions without singing. Work on the first image only.",
+    "endpoint": "https://generativelanguage.googleapis.com/v1beta/interactions",
+    "api_revision": "2026-05-20",
+    "generation_config": {
+      "thinking_level": "minimal"
+    },
+    "response_format": {
+      "type": "image",
+      "mime_type": "image/png",
+      "image_size": "1K",
+      "aspect_ratio": "1:1"
+    },
+    "store": false
+  },
+  {
+    "track": "T2",
+    "condition": "B",
+    "repeat": 2,
+    "model_requested": "gemini-nano-banana-3",
+    "inputs": [
+      {
+        "role": "test mixture",
+        "path": "T2_mix.png",
+        "sha256": "76f2e59f4780ba3766f7b6faa6b3688f357af54c5f66f0f32120cdb3b75d1c61"
+      },
+      {
+        "role": "example isolated vocals from another song",
+        "path": "R_vocals.png",
+        "sha256": "29e67076e9c2a1381c3a98391990b91c7ac2a1b1a37e7fab38874c5b08d2fbdd"
+      }
+    ],
+    "prompt": "The supplied pictures are actual grayscale linear-frequency STFT magnitudes. Each is exactly 1024 by 1024. Time runs left to right (0 to 5.11 seconds). Frequency runs bottom to top (0 to 7984.375 Hz). Black is -78 dBFS, white is 0 dBFS. All inputs share the same physical axes and scale. Return exactly one 1024 by 1024 opaque grayscale mask image. Its pixels must coincide exactly with the first image, with no shift, crop, external margins, rotation, axes, text, symbols or color. Do not reproduce the input picture's spectral brightness in your output: white means confident membership in the target class, black means nonmembership, and intermediate gray means uncertainty. Leave empty background black.\nThe first image is the test mixture of sung human voice and backing instruments. Mark the time-frequency bins in which the singing voice is the dominant source, including its moving harmonic trajectories and consonants. Exclude drum impacts, stationary or rhythmically repeated synth lines, pitched instruments, and regions without singing. Work on the first image only.\nThe second image is a separate example of isolated voice from a different song. Use it only as a cue to the visual features of singing. Do not copy its timing or contours.",
+    "endpoint": "https://generativelanguage.googleapis.com/v1beta/interactions",
+    "api_revision": "2026-05-20",
+    "generation_config": {
+      "thinking_level": "minimal"
+    },
+    "response_format": {
+      "type": "image",
+      "mime_type": "image/png",
+      "image_size": "1K",
+      "aspect_ratio": "1:1"
+    },
+    "store": false
+  },
+  {
+    "track": "T3",
+    "condition": "B",
+    "repeat": 2,
+    "model_requested": "gemini-nano-banana-3",
+    "inputs": [
+      {
+        "role": "test mixture",
+        "path": "T3_mix.png",
+        "sha256": "49af1d5c6d4301fe5c0c21094a330a37e8175375ea2aa3d239e15772dbbbe827"
+      },
+      {
+        "role": "example isolated vocals from another song",
+        "path": "R_vocals.png",
+        "sha256": "29e67076e9c2a1381c3a98391990b91c7ac2a1b1a37e7fab38874c5b08d2fbdd"
+      }
+    ],
+    "prompt": "The supplied pictures are actual grayscale linear-frequency STFT magnitudes. Each is exactly 1024 by 1024. Time runs left to right (0 to 5.11 seconds). Frequency runs bottom to top (0 to 7984.375 Hz). Black is -78 dBFS, white is 0 dBFS. All inputs share the same physical axes and scale. Return exactly one 1024 by 1024 opaque grayscale mask image. Its pixels must coincide exactly with the first image, with no shift, crop, external margins, rotation, axes, text, symbols or color. Do not reproduce the input picture's spectral brightness in your output: white means confident membership in the target class, black means nonmembership, and intermediate gray means uncertainty. Leave empty background black.\nThe first image is the test mixture of sung human voice and backing instruments. Mark the time-frequency bins in which the singing voice is the dominant source, including its moving harmonic trajectories and consonants. Exclude drum impacts, stationary or rhythmically repeated synth lines, pitched instruments, and regions without singing. Work on the first image only.\nThe second image is a separate example of isolated voice from a different song. Use it only as a cue to the visual features of singing. Do not copy its timing or contours.",
+    "endpoint": "https://generativelanguage.googleapis.com/v1beta/interactions",
+    "api_revision": "2026-05-20",
+    "generation_config": {
+      "thinking_level": "minimal"
+    },
+    "response_format": {
+      "type": "image",
+      "mime_type": "image/png",
+      "image_size": "1K",
+      "aspect_ratio": "1:1"
+    },
+    "store": false
+  },
+  {
+    "track": "T1",
+    "condition": "A",
+    "repeat": 1,
+    "model_requested": "gemini-nano-banana-3",
+    "inputs": [
+      {
+        "role": "test mixture",
+        "path": "T1_mix.png",
+        "sha256": "07338985058b54adb918869999d8bb0b9f9ef3c06c7e72d164fb220800c142e7"
+      }
+    ],
+    "prompt": "The supplied pictures are actual grayscale linear-frequency STFT magnitudes. Each is exactly 1024 by 1024. Time runs left to right (0 to 5.11 seconds). Frequency runs bottom to top (0 to 7984.375 Hz). Black is -78 dBFS, white is 0 dBFS. All inputs share the same physical axes and scale. Return exactly one 1024 by 1024 opaque grayscale mask image. Its pixels must coincide exactly with the first image, with no shift, crop, external margins, rotation, axes, text, symbols or color. Do not reproduce the input picture's spectral brightness in your output: white means confident membership in the target class, black means nonmembership, and intermediate gray means uncertainty. Leave empty background black.\nThe first image is the test mixture of sung human voice and backing instruments. Mark the time-frequency bins in which the singing voice is the dominant source, including its moving harmonic trajectories and consonants. Exclude drum impacts, stationary or rhythmically repeated synth lines, pitched instruments, and regions without singing. Work on the first image only.",
+    "endpoint": "https://generativelanguage.googleapis.com/v1beta/interactions",
+    "api_revision": "2026-05-20",
+    "generation_config": {
+      "thinking_level": "minimal"
+    },
+    "response_format": {
+      "type": "image",
+      "mime_type": "image/png",
+      "image_size": "1K",
+      "aspect_ratio": "1:1"
+    },
+    "store": false
+  },
+  {
+    "track": "T3",
+    "condition": "A",
+    "repeat": 1,
+    "model_requested": "gemini-nano-banana-3",
+    "inputs": [
+      {
+        "role": "test mixture",
+        "path": "T3_mix.png",
+        "sha256": "49af1d5c6d4301fe5c0c21094a330a37e8175375ea2aa3d239e15772dbbbe827"
+      }
+    ],
+    "prompt": "The supplied pictures are actual grayscale linear-frequency STFT magnitudes. Each is exactly 1024 by 1024. Time runs left to right (0 to 5.11 seconds). Frequency runs bottom to top (0 to 7984.375 Hz). Black is -78 dBFS, white is 0 dBFS. All inputs share the same physical axes and scale. Return exactly one 1024 by 1024 opaque grayscale mask image. Its pixels must coincide exactly with the first image, with no shift, crop, external margins, rotation, axes, text, symbols or color. Do not reproduce the input picture's spectral brightness in your output: white means confident membership in the target class, black means nonmembership, and intermediate gray means uncertainty. Leave empty background black.\nThe first image is the test mixture of sung human voice and backing instruments. Mark the time-frequency bins in which the singing voice is the dominant source, including its moving harmonic trajectories and consonants. Exclude drum impacts, stationary or rhythmically repeated synth lines, pitched instruments, and regions without singing. Work on the first image only.",
+    "endpoint": "https://generativelanguage.googleapis.com/v1beta/interactions",
+    "api_revision": "2026-05-20",
+    "generation_config": {
+      "thinking_level": "minimal"
+    },
+    "response_format": {
+      "type": "image",
+      "mime_type": "image/png",
+      "image_size": "1K",
+      "aspect_ratio": "1:1"
+    },
+    "store": false
+  },
+  {
+    "track": "T3",
+    "condition": "C",
+    "repeat": 2,
+    "model_requested": "gemini-nano-banana-3",
+    "inputs": [
+      {
+        "role": "test mixture",
+        "path": "T3_mix.png",
+        "sha256": "49af1d5c6d4301fe5c0c21094a330a37e8175375ea2aa3d239e15772dbbbe827"
+      },
+      {
+        "role": "example mixture from another song",
+        "path": "R_mix.png",
+        "sha256": "7db0e391a0686bf08decea83158f93c2dd62113e59e8ddd55993a76234fca375"
+      },
+      {
+        "role": "example isolated vocals from another song",
+        "path": "R_vocals.png",
+        "sha256": "29e67076e9c2a1381c3a98391990b91c7ac2a1b1a37e7fab38874c5b08d2fbdd"
+      }
+    ],
+    "prompt": "The supplied pictures are actual grayscale linear-frequency STFT magnitudes. Each is exactly 1024 by 1024. Time runs left to right (0 to 5.11 seconds). Frequency runs bottom to top (0 to 7984.375 Hz). Black is -78 dBFS, white is 0 dBFS. All inputs share the same physical axes and scale. Return exactly one 1024 by 1024 opaque grayscale mask image. Its pixels must coincide exactly with the first image, with no shift, crop, external margins, rotation, axes, text, symbols or color. Do not reproduce the input picture's spectral brightness in your output: white means confident membership in the target class, black means nonmembership, and intermediate gray means uncertainty. Leave empty background black.\nThe first image is the test mixture of sung human voice and backing instruments. Mark the time-frequency bins in which the singing voice is the dominant source, including its moving harmonic trajectories and consonants. Exclude drum impacts, stationary or rhythmically repeated synth lines, pitched instruments, and regions without singing. Work on the first image only.\nThe second and third images are a labelled example from a different song: mixture first, then the corresponding isolated voice. Use the pair to understand which structures carry voice. Do not copy the example's timing or contours.",
+    "endpoint": "https://generativelanguage.googleapis.com/v1beta/interactions",
+    "api_revision": "2026-05-20",
+    "generation_config": {
+      "thinking_level": "minimal"
+    },
+    "response_format": {
+      "type": "image",
+      "mime_type": "image/png",
+      "image_size": "1K",
+      "aspect_ratio": "1:1"
+    },
+    "store": false
+  },
+  {
+    "track": "T2",
+    "condition": "D",
+    "repeat": 2,
+    "model_requested": "gemini-nano-banana-3",
+    "inputs": [
+      {
+        "role": "test Demucs estimated voice",
+        "path": "T2_demucs.png",
+        "sha256": "2ff153a9ab355be76cb96b889705fa6a72a37def2c80eda9bb35686fdbd8f1ac"
+      }
+    ],
+    "prompt": "The supplied pictures are actual grayscale linear-frequency STFT magnitudes. Each is exactly 1024 by 1024. Time runs left to right (0 to 5.11 seconds). Frequency runs bottom to top (0 to 7984.375 Hz). Black is -78 dBFS, white is 0 dBFS. All inputs share the same physical axes and scale. Return exactly one 1024 by 1024 opaque grayscale mask image. Its pixels must coincide exactly with the first image, with no shift, crop, external margins, rotation, axes, text, symbols or color. Do not reproduce the input picture's spectral brightness in your output: white means confident membership in the target class, black means nonmembership, and intermediate gray means uncertainty. Leave empty background black.\nThe first image is a local separator's estimated singing-voice stem. Mark ONLY bins that most likely contain residual instrumental accompaniment, such as isolated drum or synth patterns, with little protected voice energy. Mark those white. Keep black any sung voice, its changing harmonic and onset structure, audible breaths, and every region where removing energy may damage singing. If you see no confident residual accompaniment, return an all-black mask.",
+    "endpoint": "https://generativelanguage.googleapis.com/v1beta/interactions",
+    "api_revision": "2026-05-20",
+    "generation_config": {
+      "thinking_level": "minimal"
+    },
+    "response_format": {
+      "type": "image",
+      "mime_type": "image/png",
+      "image_size": "1K",
+      "aspect_ratio": "1:1"
+    },
+    "store": false
+  },
+  {
+    "track": "T2",
+    "condition": "C",
+    "repeat": 2,
+    "model_requested": "gemini-nano-banana-3",
+    "inputs": [
+      {
+        "role": "test mixture",
+        "path": "T2_mix.png",
+        "sha256": "76f2e59f4780ba3766f7b6faa6b3688f357af54c5f66f0f32120cdb3b75d1c61"
+      },
+      {
+        "role": "example mixture from another song",
+        "path": "R_mix.png",
+        "sha256": "7db0e391a0686bf08decea83158f93c2dd62113e59e8ddd55993a76234fca375"
+      },
+      {
+        "role": "example isolated vocals from another song",
+        "path": "R_vocals.png",
+        "sha256": "29e67076e9c2a1381c3a98391990b91c7ac2a1b1a37e7fab38874c5b08d2fbdd"
+      }
+    ],
+    "prompt": "The supplied pictures are actual grayscale linear-frequency STFT magnitudes. Each is exactly 1024 by 1024. Time runs left to right (0 to 5.11 seconds). Frequency runs bottom to top (0 to 7984.375 Hz). Black is -78 dBFS, white is 0 dBFS. All inputs share the same physical axes and scale. Return exactly one 1024 by 1024 opaque grayscale mask image. Its pixels must coincide exactly with the first image, with no shift, crop, external margins, rotation, axes, text, symbols or color. Do not reproduce the input picture's spectral brightness in your output: white means confident membership in the target class, black means nonmembership, and intermediate gray means uncertainty. Leave empty background black.\nThe first image is the test mixture of sung human voice and backing instruments. Mark the time-frequency bins in which the singing voice is the dominant source, including its moving harmonic trajectories and consonants. Exclude drum impacts, stationary or rhythmically repeated synth lines, pitched instruments, and regions without singing. Work on the first image only.\nThe second and third images are a labelled example from a different song: mixture first, then the corresponding isolated voice. Use the pair to understand which structures carry voice. Do not copy the example's timing or contours.",
+    "endpoint": "https://generativelanguage.googleapis.com/v1beta/interactions",
+    "api_revision": "2026-05-20",
+    "generation_config": {
+      "thinking_level": "minimal"
+    },
+    "response_format": {
+      "type": "image",
+      "mime_type": "image/png",
+      "image_size": "1K",
+      "aspect_ratio": "1:1"
+    },
+    "store": false
+  },
+  {
+    "track": "T1",
+    "condition": "C",
+    "repeat": 2,
+    "model_requested": "gemini-nano-banana-3",
+    "inputs": [
+      {
+        "role": "test mixture",
+        "path": "T1_mix.png",
+        "sha256": "07338985058b54adb918869999d8bb0b9f9ef3c06c7e72d164fb220800c142e7"
+      },
+      {
+        "role": "example mixture from another song",
+        "path": "R_mix.png",
+        "sha256": "7db0e391a0686bf08decea83158f93c2dd62113e59e8ddd55993a76234fca375"
+      },
+      {
+        "role": "example isolated vocals from another song",
+        "path": "R_vocals.png",
+        "sha256": "29e67076e9c2a1381c3a98391990b91c7ac2a1b1a37e7fab38874c5b08d2fbdd"
+      }
+    ],
+    "prompt": "The supplied pictures are actual grayscale linear-frequency STFT magnitudes. Each is exactly 1024 by 1024. Time runs left to right (0 to 5.11 seconds). Frequency runs bottom to top (0 to 7984.375 Hz). Black is -78 dBFS, white is 0 dBFS. All inputs share the same physical axes and scale. Return exactly one 1024 by 1024 opaque grayscale mask image. Its pixels must coincide exactly with the first image, with no shift, crop, external margins, rotation, axes, text, symbols or color. Do not reproduce the input picture's spectral brightness in your output: white means confident membership in the target class, black means nonmembership, and intermediate gray means uncertainty. Leave empty background black.\nThe first image is the test mixture of sung human voice and backing instruments. Mark the time-frequency bins in which the singing voice is the dominant source, including its moving harmonic trajectories and consonants. Exclude drum impacts, stationary or rhythmically repeated synth lines, pitched instruments, and regions without singing. Work on the first image only.\nThe second and third images are a labelled example from a different song: mixture first, then the corresponding isolated voice. Use the pair to understand which structures carry voice. Do not copy the example's timing or contours.",
+    "endpoint": "https://generativelanguage.googleapis.com/v1beta/interactions",
+    "api_revision": "2026-05-20",
+    "generation_config": {
+      "thinking_level": "minimal"
+    },
+    "response_format": {
+      "type": "image",
+      "mime_type": "image/png",
+      "image_size": "1K",
+      "aspect_ratio": "1:1"
+    },
+    "store": false
+  },
+  {
+    "track": "T2",
+    "condition": "C",
+    "repeat": 1,
+    "model_requested": "gemini-nano-banana-3",
+    "inputs": [
+      {
+        "role": "test mixture",
+        "path": "T2_mix.png",
+        "sha256": "76f2e59f4780ba3766f7b6faa6b3688f357af54c5f66f0f32120cdb3b75d1c61"
+      },
+      {
+        "role": "example mixture from another song",
+        "path": "R_mix.png",
+        "sha256": "7db0e391a0686bf08decea83158f93c2dd62113e59e8ddd55993a76234fca375"
+      },
+      {
+        "role": "example isolated vocals from another song",
+        "path": "R_vocals.png",
+        "sha256": "29e67076e9c2a1381c3a98391990b91c7ac2a1b1a37e7fab38874c5b08d2fbdd"
+      }
+    ],
+    "prompt": "The supplied pictures are actual grayscale linear-frequency STFT magnitudes. Each is exactly 1024 by 1024. Time runs left to right (0 to 5.11 seconds). Frequency runs bottom to top (0 to 7984.375 Hz). Black is -78 dBFS, white is 0 dBFS. All inputs share the same physical axes and scale. Return exactly one 1024 by 1024 opaque grayscale mask image. Its pixels must coincide exactly with the first image, with no shift, crop, external margins, rotation, axes, text, symbols or color. Do not reproduce the input picture's spectral brightness in your output: white means confident membership in the target class, black means nonmembership, and intermediate gray means uncertainty. Leave empty background black.\nThe first image is the test mixture of sung human voice and backing instruments. Mark the time-frequency bins in which the singing voice is the dominant source, including its moving harmonic trajectories and consonants. Exclude drum impacts, stationary or rhythmically repeated synth lines, pitched instruments, and regions without singing. Work on the first image only.\nThe second and third images are a labelled example from a different song: mixture first, then the corresponding isolated voice. Use the pair to understand which structures carry voice. Do not copy the example's timing or contours.",
+    "endpoint": "https://generativelanguage.googleapis.com/v1beta/interactions",
+    "api_revision": "2026-05-20",
+    "generation_config": {
+      "thinking_level": "minimal"
+    },
+    "response_format": {
+      "type": "image",
+      "mime_type": "image/png",
+      "image_size": "1K",
+      "aspect_ratio": "1:1"
+    },
+    "store": false
+  },
+  {
+    "track": "T1",
+    "condition": "A",
+    "repeat": 2,
+    "model_requested": "gemini-nano-banana-3",
+    "inputs": [
+      {
+        "role": "test mixture",
+        "path": "T1_mix.png",
+        "sha256": "07338985058b54adb918869999d8bb0b9f9ef3c06c7e72d164fb220800c142e7"
+      }
+    ],
+    "prompt": "The supplied pictures are actual grayscale linear-frequency STFT magnitudes. Each is exactly 1024 by 1024. Time runs left to right (0 to 5.11 seconds). Frequency runs bottom to top (0 to 7984.375 Hz). Black is -78 dBFS, white is 0 dBFS. All inputs share the same physical axes and scale. Return exactly one 1024 by 1024 opaque grayscale mask image. Its pixels must coincide exactly with the first image, with no shift, crop, external margins, rotation, axes, text, symbols or color. Do not reproduce the input picture's spectral brightness in your output: white means confident membership in the target class, black means nonmembership, and intermediate gray means uncertainty. Leave empty background black.\nThe first image is the test mixture of sung human voice and backing instruments. Mark the time-frequency bins in which the singing voice is the dominant source, including its moving harmonic trajectories and consonants. Exclude drum impacts, stationary or rhythmically repeated synth lines, pitched instruments, and regions without singing. Work on the first image only.",
+    "endpoint": "https://generativelanguage.googleapis.com/v1beta/interactions",
+    "api_revision": "2026-05-20",
+    "generation_config": {
+      "thinking_level": "minimal"
+    },
+    "response_format": {
+      "type": "image",
+      "mime_type": "image/png",
+      "image_size": "1K",
+      "aspect_ratio": "1:1"
+    },
+    "store": false
+  },
+  {
+    "track": "T3",
+    "condition": "B",
+    "repeat": 1,
+    "model_requested": "gemini-nano-banana-3",
+    "inputs": [
+      {
+        "role": "test mixture",
+        "path": "T3_mix.png",
+        "sha256": "49af1d5c6d4301fe5c0c21094a330a37e8175375ea2aa3d239e15772dbbbe827"
+      },
+      {
+        "role": "example isolated vocals from another song",
+        "path": "R_vocals.png",
+        "sha256": "29e67076e9c2a1381c3a98391990b91c7ac2a1b1a37e7fab38874c5b08d2fbdd"
+      }
+    ],
+    "prompt": "The supplied pictures are actual grayscale linear-frequency STFT magnitudes. Each is exactly 1024 by 1024. Time runs left to right (0 to 5.11 seconds). Frequency runs bottom to top (0 to 7984.375 Hz). Black is -78 dBFS, white is 0 dBFS. All inputs share the same physical axes and scale. Return exactly one 1024 by 1024 opaque grayscale mask image. Its pixels must coincide exactly with the first image, with no shift, crop, external margins, rotation, axes, text, symbols or color. Do not reproduce the input picture's spectral brightness in your output: white means confident membership in the target class, black means nonmembership, and intermediate gray means uncertainty. Leave empty background black.\nThe first image is the test mixture of sung human voice and backing instruments. Mark the time-frequency bins in which the singing voice is the dominant source, including its moving harmonic trajectories and consonants. Exclude drum impacts, stationary or rhythmically repeated synth lines, pitched instruments, and regions without singing. Work on the first image only.\nThe second image is a separate example of isolated voice from a different song. Use it only as a cue to the visual features of singing. Do not copy its timing or contours.",
+    "endpoint": "https://generativelanguage.googleapis.com/v1beta/interactions",
+    "api_revision": "2026-05-20",
+    "generation_config": {
+      "thinking_level": "minimal"
+    },
+    "response_format": {
+      "type": "image",
+      "mime_type": "image/png",
+      "image_size": "1K",
+      "aspect_ratio": "1:1"
+    },
+    "store": false
+  },
+  {
+    "track": "T1",
+    "condition": "B",
+    "repeat": 1,
+    "model_requested": "gemini-nano-banana-3",
+    "inputs": [
+      {
+        "role": "test mixture",
+        "path": "T1_mix.png",
+        "sha256": "07338985058b54adb918869999d8bb0b9f9ef3c06c7e72d164fb220800c142e7"
+      },
+      {
+        "role": "example isolated vocals from another song",
+        "path": "R_vocals.png",
+        "sha256": "29e67076e9c2a1381c3a98391990b91c7ac2a1b1a37e7fab38874c5b08d2fbdd"
+      }
+    ],
+    "prompt": "The supplied pictures are actual grayscale linear-frequency STFT magnitudes. Each is exactly 1024 by 1024. Time runs left to right (0 to 5.11 seconds). Frequency runs bottom to top (0 to 7984.375 Hz). Black is -78 dBFS, white is 0 dBFS. All inputs share the same physical axes and scale. Return exactly one 1024 by 1024 opaque grayscale mask image. Its pixels must coincide exactly with the first image, with no shift, crop, external margins, rotation, axes, text, symbols or color. Do not reproduce the input picture's spectral brightness in your output: white means confident membership in the target class, black means nonmembership, and intermediate gray means uncertainty. Leave empty background black.\nThe first image is the test mixture of sung human voice and backing instruments. Mark the time-frequency bins in which the singing voice is the dominant source, including its moving harmonic trajectories and consonants. Exclude drum impacts, stationary or rhythmically repeated synth lines, pitched instruments, and regions without singing. Work on the first image only.\nThe second image is a separate example of isolated voice from a different song. Use it only as a cue to the visual features of singing. Do not copy its timing or contours.",
+    "endpoint": "https://generativelanguage.googleapis.com/v1beta/interactions",
+    "api_revision": "2026-05-20",
+    "generation_config": {
+      "thinking_level": "minimal"
+    },
+    "response_format": {
+      "type": "image",
+      "mime_type": "image/png",
+      "image_size": "1K",
+      "aspect_ratio": "1:1"
+    },
+    "store": false
+  },
+  {
+    "track": "T3",
+    "condition": "D",
+    "repeat": 1,
+    "model_requested": "gemini-nano-banana-3",
+    "inputs": [
+      {
+        "role": "test Demucs estimated voice",
+        "path": "T3_demucs.png",
+        "sha256": "20d2ba73641506dd48c5bb7f9d78f42d30a12e0a6f7c5aeb2652c99812ea4d7d"
+      }
+    ],
+    "prompt": "The supplied pictures are actual grayscale linear-frequency STFT magnitudes. Each is exactly 1024 by 1024. Time runs left to right (0 to 5.11 seconds). Frequency runs bottom to top (0 to 7984.375 Hz). Black is -78 dBFS, white is 0 dBFS. All inputs share the same physical axes and scale. Return exactly one 1024 by 1024 opaque grayscale mask image. Its pixels must coincide exactly with the first image, with no shift, crop, external margins, rotation, axes, text, symbols or color. Do not reproduce the input picture's spectral brightness in your output: white means confident membership in the target class, black means nonmembership, and intermediate gray means uncertainty. Leave empty background black.\nThe first image is a local separator's estimated singing-voice stem. Mark ONLY bins that most likely contain residual instrumental accompaniment, such as isolated drum or synth patterns, with little protected voice energy. Mark those white. Keep black any sung voice, its changing harmonic and onset structure, audible breaths, and every region where removing energy may damage singing. If you see no confident residual accompaniment, return an all-black mask.",
+    "endpoint": "https://generativelanguage.googleapis.com/v1beta/interactions",
+    "api_revision": "2026-05-20",
+    "generation_config": {
+      "thinking_level": "minimal"
+    },
+    "response_format": {
+      "type": "image",
+      "mime_type": "image/png",
+      "image_size": "1K",
+      "aspect_ratio": "1:1"
+    },
+    "store": false
+  }
+]

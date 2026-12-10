@@ -1,0 +1,168 @@
+[
+  {
+    "id": "T1",
+    "track": "Hydrogen",
+    "artist": "Software-Entwicklungskit",
+    "license": "CC0-1.0",
+    "start_s": 111.5,
+    "end_s": 116.61,
+    "lead_active_fraction": 0.5333333333333333,
+    "voice_to_accompaniment_db": 2.9920664773943346,
+    "inst_gain": 0.9031945673772825,
+    "common_gain": 1.2659937558164924,
+    "voice_stems": [
+      {
+        "name": "1.Hydrogen_Stem_VOX LEAD.m4a",
+        "url": "https://hydrogen.ichbinsoftware.com/1.Hydrogen_Stem_VOX%20LEAD.m4a",
+        "bytes": 6661255,
+        "sha256": "43e745069b236d23580a8ced830ca8afe7ebf8a3c20fcd97b36f49f6411fb59a"
+      }
+    ],
+    "accompaniment_stems": [
+      {
+        "name": "1.Hydrogen_Stem_DRUMS BREAK 1.m4a",
+        "url": "https://hydrogen.ichbinsoftware.com/1.Hydrogen_Stem_DRUMS%20BREAK%201.m4a",
+        "bytes": 7261294,
+        "sha256": "c94861af2817906310c1078985b3a75fe9f1769b97b033394f73d47f2d77a6f1"
+      },
+      {
+        "name": "1.Hydrogen_Stem_MINILOGUE SYNTH.m4a",
+        "url": "https://hydrogen.ichbinsoftware.com/1.Hydrogen_Stem_MINILOGUE%20SYNTH.m4a",
+        "bytes": 7347884,
+        "sha256": "adc6fe854ec0c2d47b6a49bde92afea0bbe5da6dc9908337c7c48a5b0f7fc7a9"
+      }
+    ]
+  },
+  {
+    "id": "T2",
+    "track": "Lithium",
+    "artist": "Software-Entwicklungskit",
+    "license": "CC0-1.0",
+    "start_s": 280.0,
+    "end_s": 285.11,
+    "lead_active_fraction": 0.6392156862745098,
+    "voice_to_accompaniment_db": -0.09848807245208838,
+    "inst_gain": 1.9450514570363846,
+    "common_gain": 0.8662905302047404,
+    "voice_stems": [
+      {
+        "name": "2.Lithium_Stem_VOX LEAD.m4a",
+        "url": "https://lithium.ichbinsoftware.com/2.Lithium_Stem_VOX%20LEAD.m4a",
+        "bytes": 1891628,
+        "sha256": "fc7595d9541c2d706775a17cd3351546fd294bd8119206aee1def13e218145fc"
+      },
+      {
+        "name": "2.Lithium_Stem_BGVOX MAIN.m4a",
+        "url": "https://lithium.ichbinsoftware.com/2.Lithium_Stem_BGVOX%20MAIN.m4a",
+        "bytes": 3556338,
+        "sha256": "48bbc4cef1c17139d9895217fff0b5e31113b5cf3d37fb010f300a49fca06a26"
+      }
+    ],
+    "accompaniment_stems": [
+      {
+        "name": "2.Lithium_Stem_BREAK BEAT.m4a",
+        "url": "https://lithium.ichbinsoftware.com/2.Lithium_Stem_BREAK%20BEAT.m4a",
+        "bytes": 1151294,
+        "sha256": "d798783b7b6d48c9a4207bb24e79b28d5f0f819b9e5a9c19449abae1e3b4bfa3"
+      },
+      {
+        "name": "2.Lithium_Stem_MINILOGUE_SYNTH.m4a",
+        "url": "https://lithium.ichbinsoftware.com/2.Lithium_Stem_MINILOGUE_SYNTH.m4a",
+        "bytes": 4771309,
+        "sha256": "cce3f43ad6aeb752ff8520915882ea0825a8f05d264719ac346cfc6b6f6d0237"
+      },
+      {
+        "name": "2.Lithium_Stem_FILL PIANO.m4a",
+        "url": "https://lithium.ichbinsoftware.com/2.Lithium_Stem_FILL%20PIANO.m4a",
+        "bytes": 598905,
+        "sha256": "c79205402b53f7fb4e63b899a656d632687c32f09dc55fd5d13e4272d30a7e06"
+      }
+    ]
+  },
+  {
+    "id": "T3",
+    "track": "Sodium",
+    "artist": "Software-Entwicklungskit",
+    "license": "CC0-1.0",
+    "start_s": 253.5,
+    "end_s": 258.61,
+    "lead_active_fraction": 0.5529411764705883,
+    "voice_to_accompaniment_db": -3.083985318097885,
+    "inst_gain": 0.7856630963825929,
+    "common_gain": 1.0681192857623627,
+    "voice_stems": [
+      {
+        "name": "3.Sodium_Stem_VOX LEAD.m4a",
+        "url": "https://sodium.ichbinsoftware.com/3.Sodium_Stem_VOX%20LEAD.m4a",
+        "bytes": 2385157,
+        "sha256": "85116732ae30e6f57197ae1488776463ba9689c9eb2f82935290edf94e1e0b19"
+      }
+    ],
+    "accompaniment_stems": [
+      {
+        "name": "3.Sodium_Stem_SLOW BEAT.m4a",
+        "url": "https://sodium.ichbinsoftware.com/3.Sodium_Stem_SLOW%20BEAT.m4a",
+        "bytes": 2606061,
+        "sha256": "862d924a98c185036fcff21f556dd84fc0ef765b4f2e51379f200849aa140dd1"
+      },
+      {
+        "name": "3.Sodium_Stem_PLUCK.m4a",
+        "url": "https://sodium.ichbinsoftware.com/3.Sodium_Stem_PLUCK.m4a",
+        "bytes": 5719606,
+        "sha256": "10ab3cd2935072fc9d08fc4877eb1cbc6ed7fc46805935dbce05de1fdc13b221"
+      },
+      {
+        "name": "3.Sodium_Stem_GLITCH HH.m4a",
+        "url": "https://sodium.ichbinsoftware.com/3.Sodium_Stem_GLITCH%20HH.m4a",
+        "bytes": 1763027,
+        "sha256": "b06c04048f27159ce5051da9fd433d4c6ba850584853d520ad6730eaad4a2def"
+      }
+    ]
+  },
+  {
+    "id": "R",
+    "track": "Rubidium",
+    "artist": "Software-Entwicklungskit",
+    "license": "CC0-1.0",
+    "start_s": 117.0,
+    "end_s": 122.11,
+    "lead_active_fraction": 0.6705882352941176,
+    "voice_to_accompaniment_db": 0.032204281047517574,
+    "inst_gain": 0.10414720133218179,
+    "common_gain": 3.661761759752662,
+    "voice_stems": [
+      {
+        "name": "5.Rubidium_Stem_VOX LEAD.m4a",
+        "url": "https://rubidium.ichbinsoftware.com/5.Rubidium_Stem_VOX%20LEAD.m4a",
+        "bytes": 5596194,
+        "sha256": "fe08bd5eb0588d34cb51a13581fb6e0772ea07f2692e0bc78728b169a9327129"
+      },
+      {
+        "name": "5.Rubidium_Stem_BGVOX.m4a",
+        "url": "https://rubidium.ichbinsoftware.com/5.Rubidium_Stem_BGVOX.m4a",
+        "bytes": 3273985,
+        "sha256": "8f28866ef6c352f68a6e9681d1ae855b0b8456650a9a4fc7219de6d6ac86e3e4"
+      }
+    ],
+    "accompaniment_stems": [
+      {
+        "name": "5.Rubidium_Stem_DRUMS 2.m4a",
+        "url": "https://rubidium.ichbinsoftware.com/5.Rubidium_Stem_DRUMS%202.m4a",
+        "bytes": 4926907,
+        "sha256": "0cea813c2e7fa7efb114db56363a5505d788dee86b7c8ed81ad5edcfca438ea3"
+      },
+      {
+        "name": "5.Rubidium_Stem_MINILOGUE_SYNTH.m4a",
+        "url": "https://rubidium.ichbinsoftware.com/5.Rubidium_Stem_MINILOGUE_SYNTH.m4a",
+        "bytes": 6320690,
+        "sha256": "040beb9556ec5b61f4392b6ced0f85da84e4d63b509b540a56dd2846360cb96a"
+      },
+      {
+        "name": "5.Rubidium_Stem_DRUMS MAIN.m4a",
+        "url": "https://rubidium.ichbinsoftware.com/5.Rubidium_Stem_DRUMS%20MAIN.m4a",
+        "bytes": 5692883,
+        "sha256": "1a7b9919d436fa76a5d7327efb681cb3aaa864e8d198ef39a08d6036c362747e"
+      }
+    ]
+  }
+]
