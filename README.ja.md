@@ -6,7 +6,7 @@
 
 **結論として、今回の3区間では Demucs の出力をそのまま使うのが最も良い結果でした。** Nano Banana 3（NB3）による後処理は6試行すべてで SI-SDR を下げ、低下幅の中央値は **4.70 dB** に達しました。ラウドネスをそろえたブラインド試聴でも、歌声の自然さ・伴奏の漏れの少なさの両面で、6組すべて Demucs が選ばれています。別曲のスペクトログラムを参照画像として渡すと歌声の位置を捉えやすくなる場面もありましたが、効果は曲ごとにばらつき、「歌声を保つこと」と「伴奏を削ること」のトレードオフが目立ちました。
 
-[試行別の測定値](data/trials.csv) · [試聴結果](data/listening.csv) · [モデルへの指示](data/request-plan.json) · [元の音源と切り出し区間](data/excerpts.json) · [再現手順とスクリプト](REPRODUCE.md)
+[試行別の測定値](data/trials.csv) · [試聴結果](data/listening.csv) · [モデルへの指示](data/request-plan.json) · [元の音源と切り出し区間](data/excerpts.json) · [再現手順とスクリプト](REPRODUCE.md) · [付録：スペクトログラム編集の基礎検証](docs/spectrogram-controls.md#日本語)
 
 ## 実験の素材と条件
 

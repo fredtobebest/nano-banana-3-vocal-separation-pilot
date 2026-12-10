@@ -8,7 +8,7 @@
 
 **在三段测试音乐里，直接用 Demucs 的原始输出效果最好。** Nano Banana 3（NB3）的六次后处理全部拉低了 SI-SDR，中位下降 **4.70 dB**；响度匹配后的盲听中，Demucs 在全部六组对照里都胜出，人声更完整自然，伴奏残留也更少。至于给模型提供另一首歌的频谱作为参照，有时确实能帮它更准地定位人声，但效果随曲目波动很大，而且往往需要在“保住人声”和“压低伴奏”之间做取舍。
 
-[逐次指标](data/trials.csv) · [试听选择](data/listening.csv) · [模型提示词](data/request-plan.json) · [原始分轨与取样位置](data/excerpts.json) · [复现步骤与脚本](REPRODUCE.md)
+[逐次指标](data/trials.csv) · [试听选择](data/listening.csv) · [模型提示词](data/request-plan.json) · [原始分轨与取样位置](data/excerpts.json) · [复现步骤与脚本](REPRODUCE.md) · [附录：频谱编辑的基础验证](docs/spectrogram-controls.md#中文)
 
 ## 实验素材与设置
 
