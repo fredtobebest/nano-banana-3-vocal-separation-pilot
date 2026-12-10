@@ -1,12 +1,14 @@
-[中文](README.md) · **日本語** · [English](README.en.md)
+[English](README.md) · [中文](README.zh.md) · **日本語**
 
 # Nano Banana 3 でスペクトログラムから歌声を分離できるか
+
+![SI-SDR の中央値は、元のミックスが0.02 dB、NB3 のミックスのみが1.65 dB、歌声参照ありが0.87 dB、ペア参照ありが1.01 dB、Demucs が11.49 dB、理想比率マスクが15.21 dB。NB3 による後処理では中央値で4.70 dB低下し、ブラインド試聴では6組すべてで両項目とも Demucs が選ばれた。](figures/results-at-a-glance.ja.png)
 
 音声をスペクトログラム画像にすると、画像モデルで音の領域を直接マークできます。本実験では、このやり方で曲から歌声を抜き出せるか、また Demucs で分離した歌声に残る伴奏をきれいに減らせるかを試しました。
 
 **結論として、今回の3区間では Demucs の出力をそのまま使うのが最も良い結果でした。** Nano Banana 3（NB3）による後処理は6試行すべてで SI-SDR を下げ、低下幅の中央値は **4.70 dB** に達しました。ラウドネスをそろえたブラインド試聴でも、歌声の自然さ・伴奏の漏れの少なさの両面で、6組すべて Demucs が選ばれています。別曲のスペクトログラムを参照画像として渡すと歌声の位置を捉えやすくなる場面もありましたが、効果は曲ごとにばらつき、「歌声を保つこと」と「伴奏を削ること」のトレードオフが目立ちました。
 
-[試行別の測定値](data/trials.csv) · [試聴結果](data/listening.csv) · [モデルへの指示](data/request-plan.json) · [元の音源と切り出し区間](data/excerpts.json) · [再現手順とスクリプト](REPRODUCE.md) · [付録：スペクトログラム編集の基礎検証](docs/spectrogram-controls.md#日本語)
+[試行別の測定値](data/trials.csv) · [試聴結果](data/listening.csv) · [モデルへの指示](data/request-plan.json) · [元の音源と切り出し区間](data/excerpts.json) · [再現手順とスクリプト](REPRODUCE.md) · [付録：スペクトログラム編集の基礎検証](docs/spectrogram-controls.md#日本語) · [ライセンス](LICENSE)
 
 ## 実験の素材と条件
 

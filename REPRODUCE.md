@@ -26,6 +26,8 @@ After extracting the inputs, run `python reproduction/collect.py --preview` to c
 
 For new model responses, use a separate working copy with the evaluation inputs extracted and an empty `reproduction/api/` directory. Set `GEMINI_API_KEY` locally, then run `python reproduction/collect.py --preview` and `python reproduction/collect.py`. The second command submits paid Gemini requests. The [model documentation](https://ai.google.dev/gemini-api/docs/models/gemini-nano-banana-3) gives the API configuration and pricing.
 
-The original music stems come from Software-Entwicklungskit’s *Everything Is Free*. The artist provides them under CC0. [Source stems and license](https://github.com/ichbinsoftware/everythingisfree)
-
 The [spectrogram editing appendix](docs/spectrogram-controls.md#reproduce) has its own synthetic inputs and offline scoring commands for the 39 earlier image edits.
+
+## License and source credits
+
+The project's original code and documentation are available under the [MIT License](LICENSE). The original music stems and source album index come from Software-Entwicklungskit’s *Everything Is Free*, published under [CC0 1.0](https://github.com/ichbinsoftware/everythingisfree/blob/main/LICENSE). The archives also contain Gemini API outputs preserved as experiment records.
